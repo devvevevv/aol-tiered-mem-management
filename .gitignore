@@ -1,0 +1,23 @@
+# Python
+proj-venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Compiled binaries
+workloads/matrix_mul
+workloads/linked_list
+workloads/array_scan
+workloads/stress_workload
+simulator/simulator
+simulator/*.o
+
+# Saved ML models (large binary files)
+models/*.pkl
+
+# Results
+results/
+
+# OS files
+.DS_Store

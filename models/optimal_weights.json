@@ -1,0 +1,18 @@
+{
+  "killer": {
+    "alpha": 0.05,
+    "beta": 0.95
+  },
+  "hot_cold": {
+    "alpha": 0.3,
+    "beta": 0.7
+  },
+  "uniform": {
+    "alpha": 0.5,
+    "beta": 0.5
+  },
+  "mixed": {
+    "alpha": 0.2,
+    "beta": 0.8
+  }
+}
